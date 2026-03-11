@@ -1,7 +1,7 @@
-# 👋 Hola, soy Alfonso Anillo
+# 👋 Hola, soy Alfonso Jesús Anillo Romero
 
 💻 Desarrollador Web Junior  
-📍 Cádiz, España  
+📍 Cádiz, Andalucía, España  
 
 ---
 
